@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Modern Luxury Clothing</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">AURA</div>
+            <ul class="nav-links">
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#arrivals">New Arrivals</a></li>
+                <li><a href="#about">Our Story</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="icon-btn search-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <button class="icon-btn cart-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#arrivals">New Arrivals</a></li>
+            <li><a href="#about">Our Story</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-image-container">
+            <!-- Placeholder for Hero Image -->
+            <img src="assets/hero.png" alt="Aura Summer Collection" class="hero-image" id="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title fade-in-up">The Essence<br>of Elegance</h1>
+            <p class="hero-subtitle fade-in-up delay-1">Discover our new minimalist collection for the modern
+                individual.</p>
+            <a href="#collections" class="btn btn-primary fade-in-up delay-2">Explore the Collection</a>
+        </div>
+    </header>
+
+    <!-- Featured Categories Section -->
+    <section id="collections" class="categories section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Curated Collections</h2>
+            </div>
+            <div class="category-grid">
+                <div class="category-card">
+                    <img src="assets/dresses.png" alt="Dresses" class="category-image" id="cat-dresses">
+                    <div class="category-info">
+                        <h3>Dresses</h3>
+                        <a href="#" class="link-btn">Shop Now</a>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="assets/outerwear.png" alt="Outerwear" class="category-image" id="cat-outerwear">
+                    <div class="category-info">
+                        <h3>Outerwear</h3>
+                        <a href="#" class="link-btn">Shop Now</a>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="assets/accessories.png" alt="Accessories" class="category-image" id="cat-accessories">
+                    <div class="category-info">
+                        <h3>Accessories</h3>
+                        <a href="#" class="link-btn">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Arrivals (Products) -->
+    <section id="arrivals" class="products section bg-light">
+        <div class="container">
+            <div class="section-header flex-between">
+                <h2 class="section-title">Latest Arrivals</h2>
+                <a href="#" class="link-btn">View All</a>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <div class="product-placeholder">Item 1</div>
+                        <button class="add-to-cart-btn" aria-label="Add to cart">Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <h4 class="product-name">Silk Slip Midi Dress</h4>
+                        <p class="product-price">$295</p>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <div class="product-placeholder">Item 2</div>
+                        <button class="add-to-cart-btn" aria-label="Add to cart">Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <h4 class="product-name">Cashmere Blend Overcoat</h4>
+                        <p class="product-price">$540</p>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <div class="product-placeholder">Item 3</div>
+                        <button class="add-to-cart-btn" aria-label="Add to cart">Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <h4 class="product-name">Pleated Wool Trousers</h4>
+                        <p class="product-price">$210</p>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <div class="product-placeholder">Item 4</div>
+                        <button class="add-to-cart-btn" aria-label="Add to cart">Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <h4 class="product-name">Leather Structured Tote</h4>
+                        <p class="product-price">$480</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">AURA</div>
+                    <p class="footer-desc">Redefining modern luxury through sustainable, timeless garments designed for
+                        the contemporary wardrobe.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h5 class="footer-heading">Shop</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">All Products</a></li>
+                        <li><a href="#">Lookbook</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h5 class="footer-heading">Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h5 class="footer-heading">Newsletter</h5>
+                    <p>Subscribe for exclusive access to new arrivals and collections.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit">→</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AURA Clothing. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
